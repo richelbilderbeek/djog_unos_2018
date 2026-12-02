@@ -1,10 +1,10 @@
-# Check links on the 4th day of the month.
-# 4th as the first letter of this repo is the 4th letter in the alphabet.
+# Check links on the 14th day of the month.
+# 14th as the first letter of the game name (Nature Zen) is the 14th letter in the alphabet.
 on:
   push:
   pull_request:
   schedule:
-  - cron: "0 0 4 * *"
+  - cron: "0 0 14 * *"
   workflow_dispatch:
 
 name: check_links
