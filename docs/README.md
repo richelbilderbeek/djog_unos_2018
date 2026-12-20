@@ -7,7 +7,3 @@ A god simulator by Team Octane, which was put on [Steam](https://store.steampowe
 ## Screenshots
 
 ![Nature Zen, 2019-05-30](pics/NatureZen20190530.png)
-
-## Links
-
-- [Source code](https://github.com/richelbilderbeek/djog_unos_2018)
